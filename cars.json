@@ -1,0 +1,19 @@
+{
+    "cars": [
+        {
+            "vin": "VIN001",
+            "location": "City Center",
+            "available": true
+        },
+        {
+            "vin": "VIN002",
+            "location": "Airport",
+            "available": true
+        },
+        {
+            "vin": "VIN003",
+            "location": "Train Station",
+            "available": true
+        }
+    ]
+}
